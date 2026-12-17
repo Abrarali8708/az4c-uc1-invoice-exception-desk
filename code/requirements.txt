@@ -1,0 +1,3 @@
+# List every package your code imports, pinned to an exact version (name==version).
+# Python 3.12.
+# This project uses only the Python standard library (sqlite3, urllib, json), so there are no packages to pin.
